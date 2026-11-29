@@ -2,8 +2,9 @@
 title: “Doain aku ya”
 date: 2026-11-30T01:44:00.000+07:00
 lastmod: 2026-11-30T01:44:00.000+07:00
-draft: true
+draft: false
 math: false
+description: “doain aku ya” adalah caraku meminta tolong
 tags: []
 categories:
   - Reflection
