@@ -32,6 +32,6 @@ Aku meminta mereka mendoakan rencana-rencanaku, pendidikanku, pekerjaanku, bahka
 
 Aku tidak sedang meminta mereka menyelesaikan masalahku. Aku hanya ingin mereka tahu bahwa ada sesuatu yang sedang kuusahakan, ada hal-hal yang sedang kuperjuangkan, dan ada masa-masa ketika aku membutuhkan sedikit dukungan dari orang lain.
 
-Mungkin, untuk seseorang yang terbiasa melakukan semuanya sendiri, mengatakan *“doain aku ya”* adalah bentuk kecil dari belajar percaya.
+Mungkin, untuk seseorang yang terbiasa melakukan semuanya sendiri, mengatakan *“doain aku ya”* adalah bentuk kecil dari belajar percaya, dan tanda bahwa hal-hal tersebut sudah tidak bisa kutanggung sendiri.
 
 Dan ternyata, aku tidak harus selalu bisa melakukan semuanya sendiri.
