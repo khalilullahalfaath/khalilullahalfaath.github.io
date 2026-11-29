@@ -14,7 +14,7 @@ Aku adalah orang yang dikenal sulit meminta tolong dan mempercayai orang lain. A
 
 Kalimat itu diucapkan ketika beliau membacakan satu persatu hasil pembacaan karakter kami berdasarkan *goresan tulisan tangan*. Aku tidak menyangkalnya.
 
-*“I can do everything myself, and I have to do everything myself.”*
+> *“I can do everything myself, and I have to do everything myself.”*
 
 Kalimat tersebut adalah motto yang selama ini kupegang sebagai seseorang yang belajar mandiri karena keadaan. Padahal, seharusnya kalimat semacam itu tidak perlu tumbuh dalam diri seseorang, kecuali ia telah terbiasa menganggap bahwa meminta pertolongan adalah sebuah kelemahan dan satu-satunya orang yang bisa diandalkan untuk bersandar adalah dirinya sendiri.
 
@@ -28,10 +28,12 @@ Ada banyak hal yang selama ini kupilih untuk tidak diceritakan. Bukan karena sem
 
 Lalu, ada satu hal sederhana yang belakangan ini beberapa kali kulakukan: meminta orang lain mendoakanku.
 
-Aku meminta mereka mendoakan rencana-rencanaku, pendidikanku, pekerjaanku, bahkan ujian-ujian yang harus kuhadapi. Mungkin terdengar sederhana. Namun, bagiku, meminta seseorang mendoakanku adalah salah satu bentuk keberanian untuk membuka sedikit bagian dari diriku yang biasanya tertutup rapat, dan inilah ***the saddest part of my independence*.**
+Aku meminta mereka mendoakan rencana-rencanaku, pendidikanku, pekerjaanku, bahkan ujian-ujian yang harus kuhadapi. Mungkin terdengar sederhana. Namun, bagiku, meminta seseorang mendoakanku adalah salah satu bentuk keberanian untuk membuka sedikit bagian dari diriku yang biasanya tertutup rapat,  
+
+> ***Perhaps, this is the saddest part of my independence*.**
 
 Aku tidak sedang meminta mereka menyelesaikan masalahku. Aku hanya ingin mereka tahu bahwa ada sesuatu yang sedang kuusahakan, ada hal-hal yang sedang kuperjuangkan, dan ada masa-masa ketika aku membutuhkan sedikit dukungan dari orang lain.
 
-Mungkin, untuk seseorang yang terbiasa melakukan semuanya sendiri, mengatakan *“doain aku ya”* adalah bentuk kecil dari belajar percaya, dan tanda bahwa hal-hal tersebut sudah tidak bisa kutanggung sendiri.
+Mungkin, untuk seseorang yang terbiasa melakukan semuanya sendiri, mengatakan *“doain aku ya”* adalah bentuk kecil dari belajar percaya. Sekaligus pengakuan bahwa ada hal-hal yang ternyata tidak sanggup kutanggung sendirian.
 
 Dan ternyata, aku tidak harus selalu bisa melakukan semuanya sendiri.
