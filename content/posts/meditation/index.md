@@ -1,7 +1,7 @@
 ---
-title: Meditation
+title: Meditation - Book 1
 date: 2025-07-19T01:07:00.000+08:00
-lastmod: 2026-09-21T10:09:00.000+07:00
+lastmod: 2026-12-03T04:31:00.000+07:00
 draft: false
 math: true
 description: >
