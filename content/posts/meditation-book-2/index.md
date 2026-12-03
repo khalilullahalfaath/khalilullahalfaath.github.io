@@ -1,7 +1,7 @@
 ---
 title: Meditation - Book 2
 date: 2026-12-03T04:32:00.000+07:00
-lastmod: 2026-12-04T05:55:00.000+07:00
+lastmod: 2026-12-04T06:07:00.000+07:00
 draft: true
 math: false
 description: Written in Kopi Kenangan, Jakal KM 5, at 4.30 AM, about kindness,
@@ -15,7 +15,9 @@ It is important to remind yourself that it is not your responsibility to make ev
 
 You have always been generous with giving them second chances. Perhaps even too generous. You allow people to disappoint you ***three times*** before finally deciding that enough is enough. There is nothing inherently wrong with giving people room to make mistakes; we are all imperfect, and you are no exception. But do not confuse understanding someone's shortcomings with accepting a pattern of disregard. A mistake may deserve forgiveness; repeated carelessness deserves reconsideration. 
 
-And when the time comes to walk away, do so without hatred. You do not need to punish those who have disappointed you, nor do you need to spend your days wishing that they would someday understand what they lost. Their conduct belongs to them, just as your response belongs to you. Leave with your dignity intact. Do not allow resentment to occupy the space that their presence once held.
+And when the time comes to walk away, do so completely. Do not carry them in your thoughts, do not wait for their apologies, and do not wonder whether they will someday realize what they have lost. Consider them as people who are no longer part of your world. Not because you hate them, but because you have accepted that their place in your life has come to an end. You need not punish them, confront them, or make them regret their choices. Let their actions remain their own responsibility. You have no obligation to keep a place for someone who has repeatedly shown that they do not value it.
+
+*Oh soul ...* Once you have decided to leave, let them go as though they no longer exist in your affairs. Do not follow their lives, inquire about their whereabouts, or concern yourself with what becomes of them. Their happiness is no longer yours to celebrate, their troubles are no longer yours to carry, and their opinions are no longer yours to consider. This is not cruelty. It is detachment. You are simply withdrawing your attention from something that no longer deserves a place in your life. There is a certain freedom in no longer feeling the need to know, to understand, or to be understood. *Let the relationship end not only in your actions, but also in your mind***.** For what has truly been left behind should no longer be allowed to occupy your present.
 
 Yet, while learning to recognize those who do not deserve your continued effort, never forget those who have stood beside you when you had very little to offer in return.
 
@@ -23,10 +25,6 @@ Remember the friends who stayed when life was difficult, who listened when you h
 
 Repay such people with kindness. Not because you owe them a debt that must be settled, but because gratitude should be demonstrated through the way you treat those who have treated you well. Be present when they need you. Celebrate their achievements without envy. Listen to their troubles with the same patience they once gave you. Do not wait until they are gone to recognize the value of their presence.
 
-For what is the point of learning to protect your peace if, in doing so, you become indifferent to the people who bring goodness into your life?
+For what is the point of learning to protect your peace if, in doing so, you become indifferent to the people who bring goodness into your life? Be selective with your trust, but never become incapable of trusting. Be careful with your affection, but never ashamed of giving it. Do not let the people who disappointed you determine the kind of person you become.
 
-Be selective with your trust, but never become incapable of trusting. Be careful with your affection, but never ashamed of giving it. Do not let the people who disappointed you determine the kind of person you become.
-
-Ultimately, your task is not to make everyone happy, nor is it to ensure that everyone remains in your life. Your task is to act with virtue, to recognize people by their deeds rather than their promises, to give without demanding repayment, and to know when giving more would mean abandoning yourself.
-
-**Be kind without being naive. Be forgiving without being forgetful. Be loyal without losing yourself. And above all, remember those who were kind to you when they had no obligation to be.**
+Ultimately, your task is not to make everyone happy, nor is it to ensure that everyone remains in your life. Your task is to act with virtue, to recognize people by their deeds rather than their promises, to give without demanding repayment, and to know when giving more would mean abandoning yourself. **Be kind without being naive. Be forgiving without being forgetful. Be loyal without losing yourself. And above all, remember those who were kind to you when they had no obligation to be.**
